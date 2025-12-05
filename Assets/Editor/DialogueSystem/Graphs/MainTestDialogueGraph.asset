@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6b01022530dc964cb20261ed408a5ab, type: 3}
+  m_Name: MainTestDialogueGraph
+  m_EditorClassIdentifier: 
+  <FileName>k__BackingField: MainTestDialogue
+  <Groups>k__BackingField:
+  - <ID>k__BackingField: 120cc854-8a71-4869-a97a-0773a3d4a2f9
+    <Name>k__BackingField: Introduction
+    <Position>k__BackingField: {x: 112, y: -252}
+  - <ID>k__BackingField: 4028ecee-152e-40a4-b747-d924ca57c5ad
+    <Name>k__BackingField: Insult
+    <Position>k__BackingField: {x: 112, y: 34}
+  - <ID>k__BackingField: 35206f48-e187-4812-9cb2-37424e4ce86e
+    <Name>k__BackingField: Dialogue Group
+    <Position>k__BackingField: {x: 902, y: -143}
+  <Nodes>k__BackingField:
+  - <ID>k__BackingField: 94eca99b-9207-4118-93cc-cb359973e5c0
+    <Name>k__BackingField: Start
+    <Text>k__BackingField: Oh hi there, welcome to the test realm. How may I help.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Introduce
+      <NodeID>k__BackingField: 6a3d85c6-6d82-45e6-b259-1ec44a26e6ca
+    - <Text>k__BackingField: Insult
+      <NodeID>k__BackingField: b6b4a854-0522-4971-8249-b35ab9072d41
+    <GroupID>k__BackingField: 
+    <DialogueType>k__BackingField: 1
+    <Position>k__BackingField: {x: -292, y: -41}
+  - <ID>k__BackingField: 6a3d85c6-6d82-45e6-b259-1ec44a26e6ca
+    <Name>k__BackingField: PostIntroduction
+    <Text>k__BackingField: Great to meet you!
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: d6772625-d797-4b05-8794-e214f7e21047
+    <GroupID>k__BackingField: 120cc854-8a71-4869-a97a-0773a3d4a2f9
+    <DialogueType>k__BackingField: 0
+    <Position>k__BackingField: {x: 137, y: -193}
+  - <ID>k__BackingField: d6772625-d797-4b05-8794-e214f7e21047
+    <Name>k__BackingField: PostIntorduction2
+    <Text>k__BackingField: As you can see, everything seems to be in working order.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: b5015a65-43d5-42a2-902c-914b4bbf8351
+    <GroupID>k__BackingField: 120cc854-8a71-4869-a97a-0773a3d4a2f9
+    <DialogueType>k__BackingField: 0
+    <Position>k__BackingField: {x: 487, y: -193}
+  - <ID>k__BackingField: b6b4a854-0522-4971-8249-b35ab9072d41
+    <Name>k__BackingField: PostInsult
+    <Text>k__BackingField: 'Well that wasn''t very nice was it? '
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: a72ad19b-ec51-4f05-8bc1-e38069aa1322
+    <GroupID>k__BackingField: 4028ecee-152e-40a4-b747-d924ca57c5ad
+    <DialogueType>k__BackingField: 0
+    <Position>k__BackingField: {x: 137, y: 93}
+  - <ID>k__BackingField: a72ad19b-ec51-4f05-8bc1-e38069aa1322
+    <Name>k__BackingField: PostInsult2
+    <Text>k__BackingField: I'm just a test prop, does it make you feel good to be
+      mean to me?
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: Next Dialogue
+      <NodeID>k__BackingField: b5015a65-43d5-42a2-902c-914b4bbf8351
+    <GroupID>k__BackingField: 4028ecee-152e-40a4-b747-d924ca57c5ad
+    <DialogueType>k__BackingField: 0
+    <Position>k__BackingField: {x: 487, y: 93}
+  - <ID>k__BackingField: b5015a65-43d5-42a2-902c-914b4bbf8351
+    <Name>k__BackingField: Dialogue Name
+    <Text>k__BackingField: Dialogue Text.
+    <Choices>k__BackingField:
+    - <Text>k__BackingField: New Choice
+      <NodeID>k__BackingField: 
+    <GroupID>k__BackingField: 35206f48-e187-4812-9cb2-37424e4ce86e
+    <DialogueType>k__BackingField: 1
+    <Position>k__BackingField: {x: 927, y: -84}
+  <OldGroupNames>k__BackingField:
+  - Introduction
+  - Insult
+  - Dialogue Group
+  <OldUngroupedNames>k__BackingField:
+  - Start
+  <OldGroupNodeNames>k__BackingField:
+    m_keys:
+    - Introduction
+    - Insult
+    - Dialogue Group

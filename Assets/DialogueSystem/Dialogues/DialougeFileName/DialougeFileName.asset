@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb6b79ff475e2eb4da4c2b4f6ef680db, type: 3}
+  m_Name: DialougeFileName
+  m_EditorClassIdentifier: 
+  <FileName>k__BackingField: DialougeFileName
+  <DialogueGroups>k__BackingField:
+    m_keys:
+    - {fileID: 11400000, guid: 76e10b78ddddc8a469e5af50d6071dd7, type: 2}
+    - {fileID: 11400000, guid: 49366ab47744f7d43bc6c0bff709c5e4, type: 2}
+    - {fileID: 11400000, guid: 2b69668edf5f7c24c8b774ebc96d4a69, type: 2}
+  <UngroupedDialogues>k__BackingField:
+  - {fileID: 11400000, guid: ec5a7f4ef2b5b324cafc0b0519684b70, type: 2}

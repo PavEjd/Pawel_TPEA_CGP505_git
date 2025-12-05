@@ -1,0 +1,130 @@
+/* Need to make the colours the same/into variables */
+/* Main "dialouge text" window */
+.dsystem-node__extension-container
+{
+    background-color: rgba(61, 61, 61, 1);
+    padding: 4px;
+}
+.dsystem-node__main-container
+{
+    background-color: rgba(160, 160, 160, 0.7);
+}
+
+.dsystem-node__custom-container
+{
+    background-color: rgba(104, 104, 104, 1);
+    border-radius: 4px;
+    padding: 8px;
+}
+/* "Dialogue Name */
+.dsystem-node__textfield > .unity-text-field__input 
+{
+    background-color: transparent;
+    border-color: transparent;
+    border-radius: 4px;
+    max-width: 96px; 
+    min-width: 60px;
+    max-height: 25px;
+    min-height: 25px;
+    padding: 4px;
+    color: rgba(255, 255, 255, 1); /* Text Colour */
+}
+
+.dsystem-node__textfield__hidden > .unity-text-field__input
+{
+    background-color: transparent;
+    border-color: transparent;
+}
+.dsystem-node__textfield__hidden > .unity-text-field__input:focus
+{
+    background-color: rgba(140, 180, 134, 0.7);
+    border-color: rgba(150, 194, 143, 0.84);
+}
+/*  */
+.dsystem-node__filename-textfield > .unity-text-field__input
+{
+    max-width: 1000px;
+}
+.dsystem-node__filename-textfield > .unity-text-field__input
+{
+    margin: 4px;
+    padding: 4px;
+}
+.dsystem-node__choice-textfield > .unity-text-field__input
+{
+    font-size: 11px;
+    height: 35px;
+    max-width: 1000px;
+    min-width: 0px;
+}
+.dsystem-node__choice-textfield > .unity-text-field__input:focus
+{
+    height: 25px;
+    margin: 4px;
+    padding: 4px;
+}
+/*  INPUTS */
+.dsystem-node_quote-textfield > .unity-text-field__input
+{
+    background-color:  rgba(207, 207, 207, 1);
+    border-color: transparent;
+    border-left-color: rgba(255, 0, 0, 1);
+    border-left-width: 4px;
+    padding: 4px;
+    min-height: 30px;
+    max-width: 300px;
+    color: rgba(0, 0, 0, 1);
+}
+.dsystem-node_quote-textfield > .unity-text-field__input:hover
+{
+    background-color:  rgba(236, 236, 236, 0.81);
+}
+.dsystem-node_quote-textfield > .unity-text-field__input:focus
+{
+    background-color: rgba(140, 180, 134, 0.7);
+    border-color: rgba(150, 194, 143, 0.84);
+}
+
+/* Clickable buttons (X and Add Choice) */
+.dsystem-node__button
+{
+    background-color:  rgba(255, 69, 69, 1);
+    border-color: rgba(0, 0, 0, 1);
+    max-height:25px;
+    margin: 4px;
+}
+.dsystem-node__button:hover
+{
+    background-color:  rgba(255, 0, 0, 0.5);
+}
+.dsystem-node__button:active
+{
+    border-left-color: rgba(97, 55, 55, 1);
+    background-color:  rgba(0, 255, 0, 1);
+    color: rgba(255, 255, 0, 1);
+}
+
+
+.dsystem-node__textfield
+{
+    margin-left:0px;
+}
+
+.dsystem-node__custom-data-coniter > Foldout
+{
+        margin-left: -4px;
+        margin-top: 4px;
+}
+.dsystem-node__custom-data-coniter > Foldout > TextField
+{
+        margin-left: -12px;
+        margin-top: 8px;
+}
+
+
+.unity-toggle__text
+{
+    margin-left: 2px;
+}
+
+
